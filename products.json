@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Smart Watch Elite",
+    "price": "₹24,999",
+    "img": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600",
+    "details": "Advanced health tracking, water-resistant up to 50m, and 7-day battery life."
+  },
+  {
+    "id": 2,
+    "name": "Noise Cancel Headphones",
+    "price": "₹29,999",
+    "img": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600",
+    "details": "Studio-grade sound quality with world-class active noise cancellation."
+  },
+  {
+    "id": 3,
+    "name": "4K Foldable Drone",
+    "price": "₹64,999",
+    "img": "https://images.unsplash.com/photo-1507582020474-9a35b7d455d9?auto=format&fit=crop&w=600",
+    "details": "Ultra-stable 3-axis gimbal with 4K HDR video and 30-minute flight time."
+  },
+  {
+    "id": 4,
+    "name": "Ultra Slim Laptop",
+    "price": "₹1,09,999",
+    "img": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=600",
+    "details": "Performance meets portability. 16GB RAM and latest Gen Processor."
+  },
+  {
+    "id": 5,
+    "name": "Mechanical Keyboard",
+    "price": "₹12,999",
+    "img": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=600",
+    "details": "Custom switches with RGB lighting and aluminum build."
+  },
+  {
+    "id": 6,
+    "name": "Apple Imac M4",
+    "price": "₹1,16,999",
+    "img": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=600",
+    "details": "Performance meets portability. 16GB RAM and latest Gen Processor."
+  },
+  {
+    "id": 7,
+    "name": "4K Curved Monitor",
+    "price": "₹45,999",
+    "img": "https://images.unsplash.com/photo-1585792180666-f7347c490ee2?auto=format&fit=crop&w=600",
+    "details": "34-inch ultra-wide display with 144Hz refresh rate."
+  },
+  {
+    "id": 8,
+    "name": "Premium Leather Chair",
+    "price": "₹35,999",
+    "img": "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?auto=format&fit=crop&w=600",
+    "details": "Ergonomic design with Italian leather finish."
+  },
+  {
+    "id": 9,
+    "name": "Portable SSD 2TB",
+    "img": "https://images.unsplash.com/photo-1618410320928-25228d811631?auto=format&fit=crop&w=600",
+    "price": "₹16,999",
+    "details": "Blazing fast read/write speeds in a pocket-sized design."
+  },
+  {
+    "id": 10,
+    "name": "Telephone Handset",
+    "img": "https://images.unsplash.com/photo-1534073828943-f801091bb18c?auto=format&fit=crop&w=600",
+    "price": "₹7,499",
+    "details": "The classic vintage landline phone receiver with a coiled cord."
+  },
+  {
+    "id": 11,
+    "name": "Pro Podcast Mic",
+    "img": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=600",
+    "price": "₹21,999",
+    "details": "Cardioid pickup pattern for crystal clear vocal recording."
+  },
+  {
+    "id": 12,
+    "name": "Tablet Pro 12.9",
+    "img": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=600",
+    "price": "₹94,999",
+    "details": "Liquid Retina XDR display and powerful M-series chip."
+  },
+  {
+    "id": 13,
+    "name": "VR Headset Pro",
+    "img": "https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=600",
+    "price": "₹42,999",
+    "details": "Immersive 3D virtual reality experience with high-res OLED displays."
+  },
+  {
+    "id": 14,
+    "name": "Action Camera 360",
+    "img": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600",
+    "price": "₹38,999",
+    "details": "Waterproof 5K video recording with advanced image stabilization."
+  },
+  {
+    "id": 15,
+    "name": "Smart Home Hub",
+    "img": "https://images.unsplash.com/photo-1589492477829-5e65395b66cc?auto=format&fit=crop&w=600",
+    "price": "₹9,999",
+    "details": "Control your entire home with voice commands and premium sound."
+  },
+  {
+    "id": 16,
+    "name": "Next-Gen Console",
+    "img": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=600",
+    "price": "₹54,999",
+    "details": "8K gaming support with ultra-high speed SSD and ray tracing."
+  },
+  {
+    "id": 17,
+    "name": "True Wireless Earbuds",
+    "img": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=600",
+    "price": "₹14,999",
+    "details": "Spatial audio with dynamic head tracking and 24h battery case."
+  },
+  {
+    "id": 18,
+    "name": "20000mAh Power Bank",
+    "img": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=600",
+    "price": "₹4,999",
+    "details": "Fast charging output (65W) suitable for laptops and phones."
+  },
+  {
+    "id": 19,
+    "name": "Mirrorless Camera Kit",
+    "img": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600",
+    "price": "₹89,999",
+    "details": "24MP full-frame sensor with 4K video and kit lens included."
+  },
+  {
+    "id": 20,
+    "name": "Smart Glasses",
+    "img": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=600",
+    "price": "₹26,999",
+    "details": "Capture photos and listen to music with open-ear audio frames."
+  }
+]

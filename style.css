@@ -1,0 +1,254 @@
+/* 1. Global Styles & Typography */
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    color: #334155; 
+}
+
+main { margin-top: 120px; }
+
+/* 2. Navigation Bar */
+
+.custom-nav {
+    padding: 1rem 0;
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(16px); 
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    letter-spacing: -0.5px;
+}
+
+/* Nav Pills Styling */
+
+.navbar-nav .nav-link {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #64748b !important; 
+    padding: 10px 22px !important;
+    margin: 0 5px;
+    border-radius: 50px; 
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navbar-nav .nav-link:hover {
+    color: #0d6efd !important;
+    background-color: #f1f5f9; 
+    transform: translateY(-1px);
+}
+
+.navbar-nav .nav-link.active {
+    background-color: #0d6efd !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3); 
+    transform: translateY(0);
+}
+
+/*  3. Search Component*/
+
+.search-wrapper {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 50px;
+    padding: 6px 15px;
+    transition: all 0.3s ease;
+}
+
+.search-wrapper:focus-within {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.15);
+    transform: scale(1.01);
+}
+
+#productSearch {
+    padding: 10px;
+    font-size: 1rem;
+    color: #1e293b;
+}
+
+#clearSearchBtn {
+    transition: color 0.2s;
+    cursor: pointer;
+}
+
+#clearSearchBtn:hover {
+    color: #dc3545 !important;
+}
+
+/*  4. Product Cards */
+
+.product-card {
+    border: 1px solid #f1f5f9;
+    border-radius: 20px;
+    background: #fff;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.01);
+    overflow: hidden;
+    position: relative;
+    height: 100%;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 
+                0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    border-color: transparent;
+}
+
+.img-container {
+    height: 240px;
+    overflow: hidden;
+    cursor: pointer;
+    background-color: #f8fafc;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.product-card:hover .card-img-top { transform: scale(1.08); }
+
+/* Status Badges */
+
+.cart-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: rgba(16, 172, 132, 0.95);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 50px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#cart-count-badge {
+    font-size: 0.7rem;
+    padding: 0.4em 0.6em;
+    border: 2px solid white;
+}
+
+/* 5. Buttons & Controls */
+
+.btn-add {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    font-weight: 600;
+    padding: 10px 24px;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.btn-add:hover {
+    background-color: #0b5ed7;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.4);
+    transform: translateY(-1px);
+}
+
+.btn-success {
+    background-color: #10ac84 !important;
+    border: none !important;
+    color: white !important;
+    opacity: 1 !important;
+    cursor: default;
+    padding: 10px 24px;
+    border-radius: 12px;
+}
+
+.btn-remove-premium {
+    width: 100%;
+    background-color: #fff1f2; 
+    color: #e11d48; 
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    margin-top: 15px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-remove-premium:hover {
+    background-color: #e11d48;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(225, 29, 72, 0.3);
+}
+
+/*  6. Sidebar (Offcanvas) */
+
+#cartSidebar {
+    width: 85%; 
+    max-width: 400px; 
+}
+
+.cart-item {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #f1f5f9;
+    transition: all 0.2s;
+}
+
+.cart-item:hover {
+    border-color: #e2e8f0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.cart-item-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.qty-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1px solid #dee2e6;
+    background: white;
+    font-size: 0.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.qty-btn:hover {
+    background-color: #f8f9fa;
+    border-color: #0d6efd;
+    color: #0d6efd;
+}
+
+/* Animations */
+@keyframes bounce {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+}
+
+.pulse-badge {
+    animation: bounce 0.4s ease-in-out;
+}
